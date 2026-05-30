@@ -381,16 +381,10 @@ class _AlbumResult extends StatelessWidget {
               height: 50,
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(12),
-                gradient: LinearGradient(
-                  colors: [
-                    parseColor(album.gradientColors[0]),
-                    parseColor(album.gradientColors[1]),
-                  ],
-                ),
               ),
-              child: Center(
-                child: Text(album.coverEmoji,
-                    style: const TextStyle(fontSize: 24)),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(12),
+                child: Image.asset(album.imagePath, fit: BoxFit.cover),
               ),
             ),
             const SizedBox(width: 14),

@@ -16,7 +16,6 @@ class AlbumScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final color1 = _parseColor(album.gradientColors[0]);
-    final color2 = _parseColor(album.gradientColors[1]);
 
     return Scaffold(
       backgroundColor: const Color(0xFF0A0A0A),
@@ -64,11 +63,6 @@ class AlbumScreen extends StatelessWidget {
                         height: 150,
                         decoration: BoxDecoration(
                           borderRadius: BorderRadius.circular(24),
-                          gradient: LinearGradient(
-                            begin: Alignment.topLeft,
-                            end: Alignment.bottomRight,
-                            colors: [color1, color2],
-                          ),
                           boxShadow: [
                             BoxShadow(
                               color: color1.withOpacity(0.5),
@@ -77,11 +71,10 @@ class AlbumScreen extends StatelessWidget {
                             ),
                           ],
                         ),
-                        child: Center(
-                          child: Text(
-                            album.coverEmoji,
-                            style: const TextStyle(fontSize: 70),
-                          ),
+                        child: ClipRRect(
+                          borderRadius: BorderRadius.circular(24),
+                          child:
+                              Image.asset(album.imagePath, fit: BoxFit.cover),
                         ),
                       ),
                       const SizedBox(height: 16),

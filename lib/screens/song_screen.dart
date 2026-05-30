@@ -111,12 +111,11 @@ class _SongScreenState extends State<SongScreen> with TickerProviderStateMixin {
                             height: 40,
                             decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(10),
-                              gradient:
-                                  LinearGradient(colors: [color1, color2]),
                             ),
-                            child: Center(
-                              child: Text(widget.album.coverEmoji,
-                                  style: const TextStyle(fontSize: 20)),
+                            child: ClipRRect(
+                              borderRadius: BorderRadius.circular(10),
+                              child: Image.asset(widget.album.imagePath,
+                                  fit: BoxFit.cover),
                             ),
                           ),
                           const SizedBox(width: 12),

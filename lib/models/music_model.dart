@@ -5,6 +5,7 @@ class Song {
   final String genre;
   final String lyrics;
   final String description;
+  // final String imagePath;
 
   const Song({
     required this.id,
@@ -13,6 +14,7 @@ class Song {
     required this.genre,
     required this.lyrics,
     required this.description,
+    // required this.imagePath,
   });
 }
 
@@ -22,7 +24,7 @@ class Album {
   final String year;
   final String genre;
   final String description;
-  final String coverEmoji;
+  final String imagePath;
   final List<String> gradientColors;
   final List<Song> songs;
 
@@ -32,7 +34,7 @@ class Album {
     required this.year,
     required this.genre,
     required this.description,
-    required this.coverEmoji,
+    required this.imagePath,
     required this.gradientColors,
     required this.songs,
   });

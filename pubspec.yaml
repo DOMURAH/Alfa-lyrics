@@ -20,3 +20,13 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - asset/images/album1.jfif
+    - asset/images/album2.jfif
+    - asset/images/album3.jfif
+    - asset/images/album4.jfif
+    - asset/images/album5.jfif
+    - asset/images/album6.jfif
+    - asset/images/album7.jfif
+    - asset/images/album8.jfif
+    - asset/images/album9.jfif

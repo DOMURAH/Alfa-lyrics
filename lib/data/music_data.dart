@@ -9,7 +9,7 @@ class MusicData {
       genre: 'Soul / R&B',
       description:
           'Un voyage émotionnel à travers les profondeurs de l\'âme humaine, avec des mélodies envoûtantes générées par Suno AI.',
-      coverEmoji: '✨',
+      imagePath: 'asset/images/album1.jfif',
       gradientColors: ['#FF6B35', '#F7931E'],
       songs: [
         Song(
@@ -609,7 +609,7 @@ Breaking chains''',
       genre: 'Electronic / Synthwave',
       description:
           'Plongez dans une nuit électrisante avec des beats futuristes et des synthés rétro créés par l\'intelligence artificielle.',
-      coverEmoji: '⚡',
+      imagePath: 'asset/images/album2.jfif',
       gradientColors: ['#667eea', '#764ba2'],
       songs: [
         Song(
@@ -1364,7 +1364,7 @@ Now I carry what I learned
       genre: 'Afrobeats / World',
       description:
           'Un hommage aux racines africaines, mêlant rythmes traditionnels et sons modernes dans une fusion unique.',
-      coverEmoji: '🌍',
+      imagePath: 'asset/images/album9.jfif',
       gradientColors: ['#11998e', '#38ef7d'],
       songs: [
         Song(
@@ -1950,7 +1950,7 @@ Is the road back home''',
       genre: 'Indie / Lo-fi',
       description:
           'Des moments de contemplation tranquille, des mélodies douces pour les nuits solitaires et les matins pensifs.',
-      coverEmoji: '🌙',
+      imagePath: 'asset/images/album5.jfif',
       gradientColors: ['#4facfe', '#00f2fe'],
       songs: [
         Song(
@@ -2412,7 +2412,7 @@ And slowly heal the broken heart
       genre: 'Rock / Metal',
       description:
           'Une explosion sonore intense avec des guitares puissantes et des rythmes qui font trembler les murs.',
-      coverEmoji: '🔥',
+      imagePath: 'asset/images/album6.jfif',
       gradientColors: ['#f093fb', '#f5576c'],
       songs: [
         Song(
@@ -3240,7 +3240,7 @@ What I need (what I need)''',
       genre: 'Jazz / Blues',
       description:
           'Les heures tardives d\'un club de jazz imaginaire, où l\'improvisation règne et les émotions parlent seules.',
-      coverEmoji: '🎷',
+      imagePath: 'asset/images/album8.jfif',
       gradientColors: ['#f7971e', '#ffd200'],
       songs: [
         Song(
@@ -3888,8 +3888,8 @@ I'm learning to move on''',
       genre: 'Ambient / Space',
       description:
           'Un voyage cosmique à travers les galaxies, des sons atmosphériques qui évoquent l\'immensité de l\'univers.',
-      coverEmoji: '🌌',
-      gradientColors: ['#0f0c29', '#302b63'],
+      imagePath: 'asset/images/album3.jfif',
+      gradientColors: ['#5ffc89', '#302b63'],
       songs: [
         Song(
           id: 's7_1',
@@ -4640,7 +4640,7 @@ It’s not what you say
       genre: 'Pop / Chanson',
       description:
           'Des chansons d\'amour passionnées, des mélodies mémorables pour tous ceux qui ont aimé intensément.',
-      coverEmoji: '❤️',
+      imagePath: 'asset/images/album7.jfif',
       gradientColors: ['#ff416c', '#ff4b2b'],
       songs: [
         Song(
@@ -5349,8 +5349,8 @@ Is the only thing I’m sure of (only thing I’m sure of)''',
       genre: 'Hip-Hop / Rap',
       description:
           'Des paroles percutantes sur le monde moderne, la technologie et la société, avec des beats urbains créés par l\'IA.',
-      coverEmoji: '🎤',
-      gradientColors: ['#1a1a2e', '#16213e'],
+      imagePath: 'asset/images/album4.jfif',
+      gradientColors: ['#f15c42', '#14c13e'],
       songs: [
         Song(
           id: 's9_1',
@@ -5447,7 +5447,7 @@ There was magic… in the quiet with you
           id: 's9_2',
           title: 'Heart to Hear',
           duration: '4:22',
-          genre: 'bossa nova, acoustic samba',
+          genre: 'bossa nova, acoustic guitar, jazz',
           description:
               'La vie dans la rue et les rêves qui persistent malgré tout.',
           lyrics: '''[Verse 1]
@@ -5532,113 +5532,279 @@ I’m listening to you''',
         ),
         Song(
           id: 's9_2',
-          title: 'Heart to Hear',
+          title: 'Keep Your Faith',
           duration: '4:22',
-          genre: 'bossa nova, acoustic samba',
+          genre: 'Modern  R&B fingerstyle guitar',
           description:
               'La vie dans la rue et les rêves qui persistent malgré tout.',
-          lyrics: '''[Couplet 1]
-Je viens de là où les rêves meurent
-Avant même d'avoir le temps de naître
-Mais je me bats à chaque heure
-Pour devenir ce que je veux être
+          lyrics: '''[Verse 1]
+Sunrise creeping through the blinds
+Another day a brand new climb
+Got that feeling deep inside
+Gonna make it gonna ride
 
-[Refrain]
-Rue et rêves, ma réalité
-Rue et rêves, ma vérité
-Rue et rêves, ma liberté
-Rue et rêves, mon identité
+[Prechorus]
+Yeah a little bit of magic
+A little bit of tragic
 
-[Final]
-Je rêve... toujours je rêve...''',
+[Chorus]
+Keep your faith now keep it tight
+Shine your light so super bright
+Keep your faith keep it true
+Good things gonna come to you
+
+[Verse 2]
+Road ahead it twists and turns
+Lessons learned bridges burned
+But every stumble every fall
+Makes you stronger standing tall
+
+[Bridge]
+Doubts they whisper in your ear
+Kick 'em out ban
+
+Soloing
+Chorus]
+Keep your faith now keep it tight
+Shine your light so super bright
+Keep your faith keep it true
+Good things gonna come to you
+Chorus]
+Keep your faith now keep it tight
+Shine your light so super bright
+Keep your faith keep it true
+Good things gonna come to you
+
+
+''',
         ),
         Song(
           id: 's9_2',
-          title: 'Heart to Hear',
+          title: "I'm Right Here",
           duration: '4:22',
-          genre: 'bossa nova, acoustic samba',
+          genre: 'bossa nova, acoustic jazz',
           description:
               'La vie dans la rue et les rêves qui persistent malgré tout.',
-          lyrics: '''[Couplet 1]
-Je viens de là où les rêves meurent
-Avant même d'avoir le temps de naître
-Mais je me bats à chaque heure
-Pour devenir ce que je veux être
+          lyrics: '''[Verse]
+Let's not waste the moonlight
+You're the one I want right now
+So come on over
+Won't you come closer
 
-[Refrain]
-Rue et rêves, ma réalité
-Rue et rêves, ma vérité
-Rue et rêves, ma liberté
-Rue et rêves, mon identité
+[Chorus]
+Why would I ever leave
+You are all that I need
+Why would I ever go
+You are my heart and soul
+Baby
+Don't you fear
+I'm right here
 
-[Final]
-Je rêve... toujours je rêve...''',
+[Verse 2]
+You are not alone
+You have got a home
+You're never far away from me
+No matter where you are
+You are not alone
+
+[Chorus]
+Why would I ever leave
+You are all that I need
+Why would I ever go
+You are my heart and soul
+Baby
+Don't you fear
+I'm right here
+
+SOLO GUITAR
+
+[Bridge]
+We can take our time
+No need to rush
+There's no one I'd rather be with but you
+I'll always be here for you
+You are not alone
+You have got a home
+You're never far away from me
+No matter where you are
+You are not alone
+I'm right here
+
+[Chorus]
+Why would I ever leave
+You are all that I need
+Why would I ever go
+You are my heart and soul
+Baby
+Don't you fear
+I'm right here''',
         ),
         Song(
           id: 's9_2',
-          title: 'Heart to Hear',
+          title: 'Between Us',
           duration: '4:22',
-          genre: 'bossa nova, acoustic samba',
+          genre: 'modern R&B, jazz-inflected',
           description:
               'La vie dans la rue et les rêves qui persistent malgré tout.',
-          lyrics: '''[Couplet 1]
-Je viens de là où les rêves meurent
-Avant même d'avoir le temps de naître
-Mais je me bats à chaque heure
-Pour devenir ce que je veux être
+          lyrics: '''[Verse 1]
+There’s a quiet in the room tonight
+Soft glow in your eyes, low light
+No need for words, you read my mind
+In your silence… I unwind
 
-[Refrain]
-Rue et rêves, ma réalité
-Rue et rêves, ma vérité
-Rue et rêves, ma liberté
-Rue et rêves, mon identité
+Your fingers trace where I’ve been hurt
+Like you see through every word
+Every doubt I tried to hide
+Melts away when you’re by my side
 
-[Final]
-Je rêve... toujours je rêve...''',
-        ),
-        Song(
-          id: 's9_2',
-          title: 'Heart to Hear',
-          duration: '4:22',
-          genre: 'bossa nova, acoustic samba',
-          description:
-              'La vie dans la rue et les rêves qui persistent malgré tout.',
-          lyrics: '''[Couplet 1]
-Je viens de là où les rêves meurent
-Avant même d'avoir le temps de naître
-Mais je me bats à chaque heure
-Pour devenir ce que je veux être
+[Pre-Chorus]
+Don’t move too fast… let it breathe
+This kind of love… comes quietly
+Every second… pulls me in
+Like a tide beneath my skin
 
-[Refrain]
-Rue et rêves, ma réalité
-Rue et rêves, ma vérité
-Rue et rêves, ma liberté
-Rue et rêves, mon identité
+[Chorus]
+Let it stay slow between us
+Don’t let the world rush through us
+Every touch feels like truth
+Every breath pulls me to you
 
-[Final]
-Je rêve... toujours je rêve...''',
+Stay right here… don’t break the moment
+Hearts wide open… never forced it
+If this fades… I still know
+We had something rare and slow
+
+[Verse 2]
+Muted bass in the background plays
+Like our hearts in a gentle sway
+Rhodes chords fall like midnight rain
+Soft and warm… ease the pain
+
+Your voice low like a secret call
+Saying things without saying at all
+In this space… we come alive
+No disguise… no need to hide
+
+[Pre-Chorus (Variation)]
+Hold me close… not too tight
+Let it drift… let it rise
+Every feeling… finds its place
+In the rhythm of your grace
+
+[Chorus (Lifted)]
+Let it stay slow between us
+Don’t let the world rush through us
+Every touch feels like truth
+Every breath pulls me to you
+
+Stay right here… don’t break the moment
+Hearts wide open… never forced it
+If this fades… I still know
+We had something rare and slow
+
+[Bridge (Emotional lift)]
+If tomorrow takes you away
+I’ll replay every note we made
+Every look… every sigh
+Still echoes deep inside
+
+[Break (soft / breathy)]
+Slow… don’t let it go…
+Slow… just let it flow…
+
+[Final Chorus (Stripped → Full)]
+Let it stay slow between us
+Even if time betrays us
+Every touch… every move
+Still belongs to me and you
+
+Stay right here… don’t break the moment
+Even silence feels like poetry
+If this ends… I still know
+We found something rare… and slow
+
+[Outro (close mic / whisper)]
+…just let it stay slow…
+…between us…''',
         ),
         Song(
           id: 's9_2',
           title: 'One Line With You',
           duration: '4:22',
-          genre: 'bossa nova, acoustic samba',
+          genre: 'bossa nova, jazz, fingerstyle',
           description:
               'La vie dans la rue et les rêves qui persistent malgré tout.',
-          lyrics: '''[Couplet 1]
-Je viens de là où les rêves meurent
-Avant même d'avoir le temps de naître
-Mais je me bats à chaque heure
-Pour devenir ce que je veux être
+          lyrics: '''[Verse 1]
+One line with you
+Can crack my whole day open
+One look from you
+And I’m already broken
+I save your name
+Like a match in my pocket
+One small spark
+And I can’t stop it
 
-[Refrain]
-Rue et rêves, ma réalité
-Rue et rêves, ma vérité
-Rue et rêves, ma liberté
-Rue et rêves, mon identité
+[Pre-Chorus]
+Say it once
+And I’m all in
+Come a little closer
+Let the wave begin
 
-[Final]
-Je rêve... toujours je rêve...''',
+[Chorus]
+One line with you
+And I come back
+One line with you
+And I can’t act
+Say my name
+I’m right there too
+One line with you
+One line with you
+
+[Verse 2]
+Your laugh cuts through
+Like a hook in the hallway
+Your hands say more
+Than the things you won’t say
+I try to play cool
+But you know the truth
+I fold real fast
+When it’s just me and you
+
+[Pre-Chorus]
+Say it once
+And I’m all in
+Come a little closer
+Let the wave begin
+
+[Chorus]
+One line with you
+And I come back
+One line with you
+And I can’t act
+Say my name
+I’m right there too
+One line with you
+One line with you
+Solo guitar 
+[Bridge]
+I was doing fine
+Then you pulled me under
+Soft little words
+Hit like rolling thunder
+If you want me near
+Just leave the light on
+I’m already there
+When the night is gone
+
+[Chorus]
+One line with you
+And I come back
+One line with you
+And I can’t act
+Say my name
+I’m right there too
+One line with you
+One line with you''',
         ),
         Song(
           id: 's9_2',
@@ -5929,7 +6095,7 @@ Even when we lose the light
 If it’s only for tonight…
 Let it be… real this time
 
-Hold me close… don’t let go now
+Hold me close… don’t let go nows
 Say my name… don’t slow down
 In this moment… we’re alive
 Just you and I… after midnight
@@ -5937,110 +6103,6 @@ Just you and I… after midnight
 [Outro (whisper / close mic)]
 (after midnight…)
 …still feels like you’re mine…''',
-        ),
-      ],
-    ),
-    Album(
-      id: 'a10',
-      title: 'Renaissance',
-      year: '2024',
-      genre: 'Gospel / Inspirational',
-      description:
-          'Un album de renaissance et d\'espoir, avec des chœurs puissants et des messages d\'encouragement profonds.',
-      coverEmoji: '🕊️',
-      gradientColors: ['#FC5C7D', '#6A3093'],
-      songs: [
-        Song(
-          id: 's10_1',
-          title: 'Je Me Relève',
-          duration: '4:44',
-          genre: 'Gospel',
-          description: 'L\'hymne de ceux qui se relèvent après la chute.',
-          lyrics: '''[Intro - Chœur]
-Alléluia... alléluia...
-
-[Couplet 1]
-J'ai touché le fond de l'abîme
-J'ai cru que tout était fini
-Mais dans cette nuit opaque et intime
-Une lumière a surgi
-
-[Refrain]
-Je me relève, je me relève
-Plus fort qu'avant, plus haut qu'avant
-Je me relève, je me relève
-Rien ne peut m'abattre maintenant
-
-[Couplet 2]
-Chaque cicatrice est une victoire
-Chaque larme a fait de moi
-Un homme nouveau avec une gloire
-Qui témoigne de ma foi
-
-[Refrain]
-Je me relève, je me relève
-Plus fort qu'avant, plus haut qu'avant
-Je me relève, je me relève
-Rien ne peut m'abattre maintenant
-
-[Pont - Chœur]
-Lève-toi ! Lève-toi !
-Le ciel t'appartient
-Lève-toi ! Lève-toi !
-La victoire vient
-
-[Final]
-Je me relève... je me relève... ALLÉLUIA !''',
-        ),
-        Song(
-          id: 's10_2',
-          title: 'Lumière en Moi',
-          duration: '3:52',
-          genre: 'Inspirational',
-          description:
-              'Découvrir la lumière intérieure qui guide notre chemin.',
-          lyrics: '''[Couplet 1]
-Dans les moments les plus sombres
-Quand je ne voyais plus rien
-J'ai trouvé dans les décombres
-Une lumière sur mon chemin
-
-[Refrain]
-Lumière en moi, lumière divine
-Lumière en moi, guide mes pas
-Lumière en moi, force cristalline
-Lumière en moi, ne me quitte pas
-
-[Final]
-Brille... toujours brille en moi...''',
-        ),
-        Song(
-          id: 's10_3',
-          title: 'Nouveau Chapitre',
-          duration: '4:08',
-          genre: 'Gospel',
-          description:
-              'Le commencement d\'un nouveau chapitre de vie avec foi.',
-          lyrics: '''[Couplet 1]
-Je tourne la page du passé
-Je n'y pense plus sans regret
-Ce qui était doit rester
-Dans le livre de l'ancien moi
-
-[Refrain]
-Nouveau chapitre, nouvelle vie
-Nouveau chapitre, nouvelle foi
-Nouveau chapitre, nouvelle envie
-Nouveau chapitre, nouveau moi
-
-[Pont]
-Les erreurs m'ont appris
-Les défaites m'ont forgé
-Mes larmes m'ont nourri
-Et ma force a émergé
-
-[Final]
-Nouveau chapitre... commence maintenant... AMEN !''',
         ),
       ],
     ),

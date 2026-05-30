@@ -23,7 +23,8 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
       duration: const Duration(milliseconds: 800),
       vsync: this,
     )..forward();
-    _headerAnim = CurvedAnimation(parent: _headerController, curve: Curves.easeOut);
+    _headerAnim =
+        CurvedAnimation(parent: _headerController, curve: Curves.easeOut);
   }
 
   @override
@@ -80,8 +81,12 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
                                 ),
                                 const SizedBox(height: 4),
                                 ShaderMask(
-                                  shaderCallback: (bounds) => const LinearGradient(
-                                    colors: [Color(0xFFFF6B00), Color(0xFFFFA500)],
+                                  shaderCallback: (bounds) =>
+                                      const LinearGradient(
+                                    colors: [
+                                      Color(0xFFFF6B00),
+                                      Color(0xFFFFA500)
+                                    ],
                                   ).createShader(bounds),
                                   child: Text(
                                     'Ma Collection',
@@ -101,11 +106,15 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
                               decoration: BoxDecoration(
                                 shape: BoxShape.circle,
                                 gradient: const LinearGradient(
-                                  colors: [Color(0xFFFF6B00), Color(0xFFFFA500)],
+                                  colors: [
+                                    Color(0xFFFF6B00),
+                                    Color(0xFFFFA500)
+                                  ],
                                 ),
                                 boxShadow: [
                                   BoxShadow(
-                                    color: const Color(0xFFFF6B00).withOpacity(0.4),
+                                    color: const Color(0xFFFF6B00)
+                                        .withOpacity(0.4),
                                     blurRadius: 12,
                                   ),
                                 ],
@@ -124,7 +133,8 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
                           children: [
                             _buildStat('10', 'Albums'),
                             const SizedBox(width: 12),
-                            _buildStat('${MusicData.getAllSongs().length}', 'Chansons'),
+                            _buildStat('${MusicData.getAllSongs().length}',
+                                'Chansons'),
                             const SizedBox(width: 12),
                             _buildStat('AI', 'Suno'),
                           ],
@@ -134,7 +144,8 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
                         GestureDetector(
                           onTap: () => Navigator.push(
                             context,
-                            MaterialPageRoute(builder: (_) => const SearchScreen()),
+                            MaterialPageRoute(
+                                builder: (_) => const SearchScreen()),
                           ),
                           child: Container(
                             height: 50,
@@ -151,7 +162,8 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
                                 const SizedBox(width: 16),
                                 Icon(
                                   Icons.search_rounded,
-                                  color: const Color(0xFFFF6B00).withOpacity(0.8),
+                                  color:
+                                      const Color(0xFFFF6B00).withOpacity(0.8),
                                   size: 22,
                                 ),
                                 const SizedBox(width: 12),
@@ -345,11 +357,6 @@ class _AlbumCardState extends State<_AlbumCard>
                     margin: const EdgeInsets.all(12),
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(14),
-                      gradient: LinearGradient(
-                        begin: Alignment.topLeft,
-                        end: Alignment.bottomRight,
-                        colors: [color1, color2],
-                      ),
                       boxShadow: [
                         BoxShadow(
                           color: color1.withOpacity(0.4),
@@ -358,11 +365,10 @@ class _AlbumCardState extends State<_AlbumCard>
                         ),
                       ],
                     ),
-                    child: Center(
-                      child: Text(
-                        widget.album.coverEmoji,
-                        style: const TextStyle(fontSize: 44),
-                      ),
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(14),
+                      child: Image.asset(widget.album.imagePath,
+                          fit: BoxFit.cover),
                     ),
                   ),
                 ),
