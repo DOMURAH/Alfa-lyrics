@@ -1,50 +1,62 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import 'screens/welcome_screen.dart';
-import 'screens/home_screen.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hive_flutter/hive_flutter.dart';
+import 'package:flutter_premium_app/core/theme/app_theme.dart';
+import 'package:flutter_premium_app/data/services/notification_service.dart';
+import 'package:flutter_premium_app/data/services/settings_service.dart';
+import 'package:flutter_premium_app/presentation/providers/router_provider.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_quill/flutter_quill.dart'
+    show FlutterQuillLocalizations;
 
-void main() async {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-  SystemChrome.setSystemUIOverlayStyle(
-    const SystemUiOverlayStyle(
-      statusBarColor: Colors.transparent,
-      statusBarIconBrightness: Brightness.light,
+  await Hive.initFlutter();
+  await SettingsService.initialize();
+  await NotificationService.instance.initialize();
+  await NotificationService.instance.requestPermissions();
+
+  runApp(
+    const ProviderScope(
+      child: PremiumApp(),
     ),
   );
-
-  final prefs = await SharedPreferences.getInstance();
-  final isFirstTime = prefs.getBool('is_first_time') ?? true;
-
-  runApp(AlfaMusicApp(isFirstTime: isFirstTime));
 }
 
-class AlfaMusicApp extends StatelessWidget {
-  final bool isFirstTime;
-
-  const AlfaMusicApp({super.key, required this.isFirstTime});
+class PremiumApp extends ConsumerWidget {
+  const PremiumApp({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Alfa Music',
+  Widget build(BuildContext context, WidgetRef ref) {
+    final router = ref.watch(routerProvider);
+
+    return MaterialApp.router(
+      title: 'Premium Flutter App',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        useMaterial3: true,
-        brightness: Brightness.dark,
-        colorScheme: const ColorScheme.dark(
-          primary: Color(0xFFFF6B00),
-          secondary: Color(0xFFFFA500),
-        ),
-        scaffoldBackgroundColor: const Color(0xFF0A0A0A),
-        appBarTheme: const AppBarTheme(
-          backgroundColor: Colors.transparent,
-          elevation: 0,
-          iconTheme: IconThemeData(color: Colors.white),
-        ),
-      ),
-      home: isFirstTime ? const WelcomeScreen() : const HomeScreen(),
+      theme: AppTheme.darkTheme,
+      routerConfig: router,
+      builder: (context, child) {
+        return AnimatedTheme(
+          duration: const Duration(milliseconds: 400),
+          data: AppTheme.darkTheme,
+          child: AnimatedSwitcher(
+            duration: const Duration(milliseconds: 350),
+            switchInCurve: Curves.easeOutCubic,
+            switchOutCurve: Curves.easeInCubic,
+            child: child,
+          ),
+        );
+      },
+      localizationsDelegates: const [
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        FlutterQuillLocalizations.delegate,
+      ],
+      supportedLocales: const [
+        Locale('fr'),
+        Locale('en'),
+      ],
     );
   }
 }
